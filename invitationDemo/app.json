@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/index/index"
+   ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "会议邀请函",
+    "navigationBarBackgroundColor": "#00B26A"
+  },
+  "style": "v2",
+  "componentFramework": "glass-easel",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

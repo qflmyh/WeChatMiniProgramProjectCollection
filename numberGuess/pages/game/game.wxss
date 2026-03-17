@@ -1,0 +1,12 @@
+/* pages/game/game.wxss */
+input {
+  border: 1rpx solid green;
+  margin: 30rpx 0;
+  height: 90rpx;
+  border-radius: 20rpx;
+}
+
+/* 提示框 */
+#tip {
+  height:800rpx;
+}

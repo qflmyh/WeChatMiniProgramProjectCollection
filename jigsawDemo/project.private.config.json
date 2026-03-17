@@ -1,0 +1,15 @@
+{
+  "condition": {
+    "miniprogram": {
+      "list": [
+        {
+          "name": "game",
+          "pathName": "pages/game/game",
+          "query": "level=pic01.jpg",
+          "scene": null,
+          "launchMode": "default"
+        }
+      ]
+    }
+  }
+}

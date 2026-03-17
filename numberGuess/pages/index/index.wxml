@@ -1,0 +1,5 @@
+<view class="container">
+  <button bind:tap="goToGame" type="primary">开始游戏</button>
+  <button bind:tap="goToRules" type="primary">游戏规则</button>
+  <button bind:tap="goToAbout" type="primary">关于我们</button>
+</view>
